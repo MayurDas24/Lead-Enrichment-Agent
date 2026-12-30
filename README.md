@@ -1,6 +1,5 @@
 # Lead Enrichment Agent
 
-[![CI](https://github.com/MayurDas24/Lead-Enrichment-Agent/actions/workflows/ci.yml/badge.svg)](https://github.com/MayurDas24/Lead-Enrichment-Agent/actions/workflows/ci.yml)
 ![Python 3.11+](https://img.shields.io/badge/python-3.11%2B-blue)
 
 An autonomous agent that turns a company domain into structured lead intelligence: what the
