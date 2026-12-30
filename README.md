@@ -201,9 +201,9 @@ It found a problem straight away. The agent rated its Vapi result 0.85, but reca
 stopped at a blog byline and missed three executives announced in other posts. The agent now
 ranks such posts higher and keeps looking until it finds someone with a title.
 
-The committed sample scores **96% precision and 83% recall**. Its one error is a person known
-only from a 2022 headline; the five misses are people or emails on pages the agent did not open or
-names the model skipped.
+The committed sample scores **93% precision and 84% recall**. Its two errors are a person known
+only from a 2022 headline, and a LinkedIn link to a second, nearly empty profile of the right
+person. The five misses are on pages the agent did not open or names the model skipped.
 
 Scores are provisional until a person has checked the key and filled in `verified_by`.
 
@@ -232,6 +232,10 @@ Several tests are regressions for bugs found in live runs. No API key is needed.
   detail the pages do not state can slip in.
 - Old press releases stay online, so a listed person may have since changed role. `source_url`
   shows where each name came from.
+- LinkedIn matching needs the person and the company in the same search result. If someone has two
+  profiles, it can pick the wrong one.
+- A customer quoted in a testimonial can still be listed as staff when no employer is printed
+  beside the name. The scorecard flagged this in one repeat run.
 - LLM output varies between runs, so page choices and wording can differ slightly.
 - Costs are estimates from public list prices recorded in `llm/base.py`.
 - Raw HTML token counts are estimated at 4 characters per token; LLM usage comes from the API.

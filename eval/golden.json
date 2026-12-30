@@ -40,9 +40,9 @@
       ],
       "people": [
         {"name": "Jordan Dearsley", "linkedin": "https://www.linkedin.com/in/jordandearsley", "evidence": "https://vapi.ai/blog/series-b"},
-        {"name": "Jayson Noland", "title_keywords": ["cfo"], "evidence": "https://vapi.ai/blog/jayson-noland-cfo"},
+        {"name": "Jayson Noland", "title_keywords": ["cfo"], "linkedin": "https://www.linkedin.com/in/jayson-noland-783736", "evidence": "https://vapi.ai/blog/jayson-noland-cfo"},
         {"name": "Jeff Liu", "title_keywords": ["engineering"], "evidence": "https://vapi.ai/blog/meet-jeff-liu-vapis-new-vp-of-engineering"},
-        {"name": "Nathalie Criou", "title_keywords": ["product"], "evidence": "https://vapi.ai/blog/meet-nathalie-criou"}
+        {"name": "Nathalie Criou", "title_keywords": ["product"], "linkedin": "https://www.linkedin.com/in/nathaliecriou", "evidence": "https://vapi.ai/blog/meet-nathalie-criou"}
       ]
     }
   }
