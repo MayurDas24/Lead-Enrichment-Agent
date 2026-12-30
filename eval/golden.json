@@ -1,0 +1,49 @@
+{
+  "verified_by": "",
+  "verified_on": "",
+  "companies": {
+    "postman.com": {
+      "emails": [
+        {"value": "info@postman.com", "evidence": "https://www.postman.com/company/contact-us/"},
+        {"value": "help@postman.com", "evidence": "https://www.postman.com/company/contact-sales/"},
+        {"value": "info-jp@postman.com", "required": false, "evidence": "https://www.postman.com/company/contact-us/"},
+        {"value": "accommodations@postman.com", "required": false, "evidence": "https://www.postman.com/company/careers/"},
+        {"value": "security@postman.com", "required": false, "evidence": "https://www.postman.com/security/"},
+        {"value": "privacy@postman.com", "required": false, "evidence": "https://privacy.postman.com/policies/"}
+      ],
+      "people": [
+        {"name": "Abhinav Asthana", "title_keywords": ["ceo"], "linkedin": "https://www.linkedin.com/in/abhinavasthana", "evidence": "https://www.postman.com/company/press-media/"},
+        {"name": "Ankit Sobti", "title_keywords": ["cto"], "linkedin": "https://www.linkedin.com/in/ankit-sobti", "evidence": "https://www.postman.com/company/press-media/"},
+        {"name": "Abhijit Kane", "title_keywords": ["founder"], "linkedin": "https://www.linkedin.com/in/abhijitkane", "evidence": "https://www.postman.com/company/press-media/"}
+      ]
+    },
+    "supabase.com": {
+      "emails": [
+        {"value": "abuse@supabase.com", "evidence": "https://supabase.com/contact-us"},
+        {"value": "help-events@supabase.com", "evidence": "https://supabase.com/contact-us"},
+        {"value": "legal@supabase.com", "evidence": "https://supabase.com/contact-us"},
+        {"value": "privacy@supabase.com", "evidence": "https://supabase.com/contact-us"},
+        {"value": "security@supabase.com", "evidence": "https://supabase.com/contact-us"},
+        {"value": "legal@supabase.io", "required": false, "evidence": "https://supabase.com/terms"}
+      ],
+      "people": [
+        {"name": "Paul Copplestone", "title_keywords": ["ceo"], "linkedin": "https://www.linkedin.com/in/paulcopplestone", "evidence": "https://supabase.com/blog/supabase-series-f"},
+        {"name": "Ant Wilson", "linkedin": "https://www.linkedin.com/in/ant-wilson-46179937", "evidence": "https://supabase.com/blog/supabase-series-b"},
+        {"name": "Tracy Lane", "title_keywords": ["counsel"], "linkedin": "https://www.linkedin.com/in/tracy-lane-5baa7023", "evidence": "https://supabase.com/contact-us"},
+        {"name": "Caryn Marooney", "required": false, "title_keywords": ["board"], "linkedin": "https://www.linkedin.com/in/caryn-marooney", "evidence": "https://supabase.com/blog/supabase-series-a"}
+      ]
+    },
+    "vapi.ai": {
+      "emails": [
+        {"value": "support@vapi.ai", "evidence": "https://vapi.ai/support"},
+        {"value": "team@vapi.ai", "evidence": "https://vapi.ai/brand"}
+      ],
+      "people": [
+        {"name": "Jordan Dearsley", "linkedin": "https://www.linkedin.com/in/jordandearsley", "evidence": "https://vapi.ai/blog/series-b"},
+        {"name": "Jayson Noland", "title_keywords": ["cfo"], "evidence": "https://vapi.ai/blog/jayson-noland-cfo"},
+        {"name": "Jeff Liu", "title_keywords": ["engineering"], "evidence": "https://vapi.ai/blog/meet-jeff-liu-vapis-new-vp-of-engineering"},
+        {"name": "Nathalie Criou", "title_keywords": ["product"], "evidence": "https://vapi.ai/blog/meet-nathalie-criou"}
+      ]
+    }
+  }
+}
