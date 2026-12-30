@@ -205,7 +205,8 @@ The committed sample scores **93% precision and 84% recall**. Its two errors are
 only from a 2022 headline, and a LinkedIn link to a second, nearly empty profile of the right
 person. The five misses are on pages the agent did not open or names the model skipped.
 
-Scores are provisional until a person has checked the key and filled in `verified_by`.
+The key was checked by hand on 2026-12-31. If `verified_by` is empty, the report marks its scores as
+provisional.
 
 The key covers only the three test companies and was used while improving the agent, so the score
 is a regression check, not an estimate of accuracy on unseen sites. Facts that are true but
