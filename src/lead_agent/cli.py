@@ -70,7 +70,15 @@ def run(
         raise typer.Exit(2) from None
 
     paths = output or [Path("output/output.json")]
-    records = asyncio.run(_run(targets, settings, llm, paths))
+    console.print("Starting the browser. Press Ctrl+C to stop.")
+    try:
+        records = asyncio.run(_run(targets, settings, llm, paths))
+    except KeyboardInterrupt:
+        # Half-closed browser pipes report harmless errors while the process exits.
+        sys.unraisablehook = lambda _: None
+        logging.getLogger("asyncio").disabled = True
+        console.print("[yellow]Stopped by Ctrl+C.[/yellow] Finished domains were already saved.")
+        raise typer.Exit(130) from None
     _print_summary(records, paths)
     if all(record.status is RunStatus.FAILED for record in records):
         raise typer.Exit(1)
